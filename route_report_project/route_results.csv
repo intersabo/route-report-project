@@ -1,0 +1,3 @@
+from_stop,to_stop,distance_km,status,distance_km_num
+Berlin,Potsdam,27.19,OK,27.19
+Potsdam,Brandenburg,36.24,OK,36.24
