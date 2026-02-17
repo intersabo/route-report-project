@@ -2,9 +2,9 @@ ROUTE DISTANCE REPORT
 =====================
 Total stops: 3
 Total legs: 2
-Total distance (km): 63.43
-Average leg (km): 31.72
+Total distance (km): 62.11
+Average leg (km): 31.05
 
 Legs:
-- Berlin -> Potsdam: 27.19 km (OK)
-- Potsdam -> Brandenburg: 36.24 km (OK)
+- Berlin -> Potsdam: 28.25 km (OK)
+- Potsdam -> Brandenburg: 33.86 km (OK)
